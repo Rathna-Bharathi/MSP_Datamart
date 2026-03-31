@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: raw
+    database: cuna_model
+    schema: raw
+    tables:
+      - name: account
+      - name: member
+      - name: loan
+      - name: share
+      - name: network
+      - name: dividend_method
+      - name: loan_type
+      - name: share_type
+      - name: kyc_status
